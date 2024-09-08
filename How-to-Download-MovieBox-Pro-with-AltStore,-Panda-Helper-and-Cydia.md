@@ -30,7 +30,7 @@
    - Tap “Trust” to allow the app to run.
 
 6. **Launch MovieBox Pro**:
-   - You should now be able to open MovieBox Pro from your home screen.
+   - You should now be able to open MovieBox Pro from your home screen. More Guides - https://moviebox.online/
 
 Remember, downloading apps from unofficial sources can pose security risks, so always be cautious and ensure you're downloading from trusted sources. Additionally, using third-party apps for streaming content may violate certain terms of service or laws in your region, so proceed with awareness of potential legal implications.
 
